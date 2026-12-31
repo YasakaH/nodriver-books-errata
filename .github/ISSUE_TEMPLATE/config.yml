@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Errata on the website
+    url: https://versatilesparks.qzz.io/errata/
+    about: Known corrections for both books.
+  - name: Report by email
+    url: mailto:yasaka.hanini@protonmail.com
+    about: Email reports are also eligible for the bounty.

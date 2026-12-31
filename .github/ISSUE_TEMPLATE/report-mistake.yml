@@ -1,0 +1,59 @@
+name: Report a mistake in the book
+description: Report an error in the Python Browser Automation Cookbook or the Browser Automation Playbook. The first valid report of each distinct error is credited and rewarded (see BOUNTY.md).
+title: "[Mistake] "
+labels: ["mistake report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the books. Please read [BOUNTY.md](https://github.com/YasakaH/nodriver-books-errata/blob/main/BOUNTY.md) for what counts and the rules.
+  - type: dropdown
+    id: book
+    attributes:
+      label: Book
+      options:
+        - Python Browser Automation Cookbook
+        - Browser Automation Playbook
+    validations:
+      required: true
+  - type: input
+    id: edition
+    attributes:
+      label: Edition or version
+      description: Shown on the copyright page or in the file name, for example v1.0.0 (Cookbook) or v2.0.0 (Playbook). Also say which format you read (PDF, EPUB, Kindle).
+      placeholder: v2.0.0, PDF
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Page or recipe number
+      placeholder: Page 112, Recipe 23
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: Quote the exact wording or code, and if code fails, include the error message and your nodriver, Chrome and Python versions.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix
+      description: What the text or code should say instead.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Name for credit
+      description: Optional. How you would like to be credited in the next edition. Leave blank to use your GitHub username, or write "no credit".
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have checked the open and closed issues, and this mistake has not been reported before.
+          required: true
